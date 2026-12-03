@@ -1,0 +1,30 @@
+{
+  "jeepney": {
+    "base": 14,
+    "covered": 4,
+    "perKm": 2,
+    "date": "2026-09-28",
+    "source": "https://ptvnews.ph/ltfrb-releases-new-matrices-for-puv-fare-hikes-effective-sept-28/"
+  },
+  "bus": {
+    "base": 12,
+    "covered": 5,
+    "perKm": 2.2,
+    "date": "2026-09-28",
+    "source": "https://ptvnews.ph/ltfrb-releases-new-matrices-for-puv-fare-hikes-effective-sept-28/"
+  },
+  "tricycle": {
+    "base": 12,
+    "covered": 2,
+    "perKm": 0.5,
+    "date": "2024-04-17",
+    "source": "https://www.batangascity.gov.ph/web/current-news/6358-fare-matrix-sa-mga-traysikel-ipatutupad-sa-batangas-city"
+  },
+  "motorcycle": {
+    "base": 30,
+    "covered": 1,
+    "perKm": 10,
+    "date": "2026-12-04",
+    "source": "https://taximaxim.com/ph/en/tariff/index/?category=MOTOTAXI&city=7982-batangas&tariff=1462"
+  }
+}

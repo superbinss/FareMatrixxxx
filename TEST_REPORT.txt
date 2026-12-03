@@ -1,0 +1,16 @@
+FareMatrix V7 — local reference fare update
+
+Current tests: embedded Chromium, standalone HTML and GitHub HTML with scripts inlined. Direct file:// and localhost navigation blocked by browser policy. Live GitHub deployment and service-worker reload not tested.
+
+Standalone: jeepney, 14.2 km regular ₱34.25, student ₱27.50
+Standalone: bus, 14.2 km regular ₱32.25, student ₱25.75
+Standalone: tricycle, 14.2 km regular ₱18.08, student ₱14.46
+Standalone: motorcycle, 14.2 km regular ₱161.54, student ₱161.54
+GitHub source embedded: jeepney, 14.2 km regular ₱34.25, student ₱27.50
+GitHub source embedded: bus, 14.2 km regular ₱32.25, student ₱25.75
+GitHub source embedded: tricycle, 14.2 km regular ₱18.08, student ₱14.46
+GitHub source embedded: motorcycle, 14.2 km regular ₱161.54, student ₱161.54
+
+Passed in both embedded builds: clean dropdown labels, numeric fares for four modes, passenger selection, manual ₱45 fare override, confirm and save trip, menu opening/closing, theme switching. No page-level JavaScript errors observed in these tests. Saved trip visible in session; persistence across physical browser sessions not verified.
+
+Tricycle reference: ₱12 first 2 km (2024 Batangas City notice) + ₱0.50/km (2019 ordinance; assumed unchanged). Not a verified current combined tariff; shared passenger only. Motorcycle reference: Maxim Batangas intercity one-way ₱30 first 1 km + ₱10/km; no live prices, no Angkas rate, no motorcycle discount modeled. Service availability unconfirmed for unlisted rides. All distances approximate.
